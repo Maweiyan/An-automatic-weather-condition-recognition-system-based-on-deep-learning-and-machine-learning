@@ -1,0 +1,2839 @@
+numpy                    2.2.6
+opencv-python            4.12.0.88
+openpyxl                 3.1.5
+pandas                   2.3.3
+seaborn                  0.13.2
+torch                    2.9.1
+torchvision              0.24.1
+xgboost                  3.1.1
+joblib                   1.5.2
+lightgbm                 4.6.0
+matplotlib               3.10.6
+
+CNN:
+C:\ProgramData\miniconda3\python.exe C:\Users\13974\Desktop\Weather\cnn_model.py 
+The data loading is complete. The total number of samples: 1125
+The sample size of the training set: 400, The number of test set samples: 725
+Image: Cloudy\cloudy186.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy293.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy290.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy275.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy169.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy230.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy129.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy118.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy162.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy153.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy175.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy210.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy32.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy271.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy238.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy81.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy283.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy193.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy297.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy63.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy209.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy108.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy208.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy164.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy82.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy126.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy105.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy154.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy17.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy26.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy30.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy102.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy96.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy173.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy58.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy53.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy49.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy185.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy252.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy144.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy59.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy168.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy123.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy215.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy14.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy214.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy51.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy1.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy43.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy250.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy87.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy167.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy36.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy178.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy280.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy265.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy125.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy100.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy226.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy157.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy65.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy86.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy249.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy76.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy188.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy28.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy236.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy197.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy60.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy243.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy134.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy124.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy98.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy12.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy212.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy216.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy268.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy29.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy182.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy281.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy263.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy198.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy233.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy269.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy222.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy228.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy62.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy130.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy16.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy131.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy204.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy247.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy83.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy213.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy25.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy279.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy282.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy67.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy23.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy148.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy9.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy8.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy191.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy171.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy106.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy52.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy111.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy278.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy276.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy174.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy257.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy15.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy74.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy66.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy246.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy161.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy45.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy205.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy4.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy155.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy267.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy221.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy138.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy42.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy239.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy115.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy248.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy75.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy260.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy160.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy253.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy147.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy180.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy184.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy136.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy183.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy291.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy245.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy203.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy94.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy187.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy121.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy299.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy152.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy296.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy117.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy166.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy277.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy151.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy251.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy109.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy114.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy261.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy68.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy231.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy266.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy234.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy135.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy273.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy156.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy40.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy119.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy220.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy258.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy264.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy143.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy274.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy88.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy93.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy254.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy199.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy170.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy79.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy256.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy90.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy172.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy101.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy227.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy35.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy20.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy292.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy92.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy190.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy110.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy61.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy206.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy2.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy141.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy112.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy113.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy294.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy139.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy80.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy146.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy163.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy201.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy211.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy225.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy11.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy150.jpg  Predict weather categories: Cloudy_Overcast
+Image: Rain\rain43.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain199.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain113.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain188.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain137.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain1.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain103.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain130.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain195.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain64.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain206.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain109.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain104.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain197.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain128.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain96.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain157.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain99.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain198.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain172.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain178.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain93.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain138.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain181.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain56.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain95.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain131.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain161.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain92.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain123.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain125.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain37.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain13.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain122.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain61.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain44.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain84.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain169.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain20.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain77.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain164.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain184.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain155.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain94.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain18.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain49.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain50.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain215.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain148.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain29.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain45.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain121.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain59.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain47.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain100.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain115.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain52.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain204.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain168.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain129.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain190.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain16.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain154.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain55.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain146.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain159.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain83.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain25.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain35.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain80.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain57.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain196.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain98.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain48.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain108.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain71.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain88.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain156.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain36.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain126.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain192.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain153.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain60.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain72.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain42.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain114.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain141.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain117.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain22.jpeg  Predict weather categories: Rain_Normal
+Image: Rain\rain82.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain135.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain27.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain214.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain209.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain4.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain11.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain89.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain171.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain78.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain112.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain3.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain75.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain39.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain111.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain149.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain167.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain142.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain134.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain210.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain70.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain58.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain33.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain86.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain74.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain66.jpg  Predict weather categories: Rain_Normal
+Image: Shine\shine122.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine105.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine66.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine152.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine228.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine51.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine146.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine53.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine106.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine50.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine180.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine22.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine179.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine35.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine125.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine116.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine86.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine108.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine161.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine95.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine221.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine137.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine229.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine126.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine131.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine181.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine107.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine20.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine78.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine154.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine210.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine162.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine246.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine159.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine202.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine36.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine135.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine201.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine198.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine76.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine46.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine172.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine220.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine234.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine13.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine249.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine79.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine156.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine227.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine11.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine205.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine218.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine14.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine15.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine197.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine123.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine10.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine63.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine65.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine191.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine212.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine188.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine8.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine231.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine244.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine195.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine203.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine115.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine24.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine42.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine155.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine109.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine104.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine132.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine89.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine150.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine75.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine45.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine153.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine12.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine176.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine241.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine245.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine80.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine217.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine164.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine118.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine250.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine138.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine90.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine208.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine216.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine148.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine26.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine47.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine200.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine206.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine173.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine25.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine239.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine232.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine87.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine147.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine165.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine59.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine99.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine225.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine71.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine169.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine23.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine240.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine139.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine43.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine27.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine187.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine74.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine196.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine143.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine128.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine226.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine167.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine31.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine192.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine174.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine193.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine85.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine170.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine215.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine168.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine93.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine127.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine67.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine251.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine171.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine242.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine175.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine83.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine252.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine114.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine199.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine183.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine144.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine253.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine40.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine41.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine88.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine37.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine29.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine222.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine57.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine84.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine219.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine1.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise320.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise155.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise172.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise149.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise56.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise69.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise9.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise15.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise174.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise159.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise153.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise119.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise186.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise7.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise47.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise71.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise13.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise194.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise348.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise281.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise100.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise167.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise42.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise51.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise196.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise177.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise74.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise151.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise12.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise86.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise300.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise173.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise335.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise108.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise350.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise5.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise212.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise342.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise161.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise192.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise288.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise206.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise127.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise304.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise314.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise90.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise137.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise267.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise263.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise131.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise160.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise31.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise277.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise224.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise91.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise53.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise144.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise271.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise346.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise247.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise294.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise329.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise307.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise165.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise152.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise36.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise39.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise64.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise279.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise6.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise193.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise1.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise94.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise116.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise319.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise66.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise338.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise135.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise117.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise73.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise16.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise83.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise243.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise147.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise121.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise35.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise112.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise278.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise23.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise79.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise198.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise356.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise168.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise40.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise202.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise45.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise219.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise150.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise241.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise236.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise239.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise195.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise275.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise65.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise126.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise156.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise95.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise326.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise89.jpeg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise354.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise29.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise133.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise301.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise257.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise339.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise231.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise115.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise311.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise191.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise113.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise289.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise125.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise37.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise298.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise157.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise32.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise357.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise178.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise20.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise209.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise207.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise164.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise230.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise96.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise80.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise122.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise67.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise272.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise78.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise246.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise322.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise316.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise26.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise166.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise333.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise110.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise109.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise162.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise128.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise221.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise52.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise101.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise169.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise14.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise182.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise203.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise235.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise189.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise145.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise229.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise49.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise72.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise199.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise88.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise184.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise340.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise244.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise188.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise97.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise205.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise214.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise352.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise75.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise308.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise261.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise251.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise295.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise258.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise343.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise317.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise269.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise24.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise63.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise286.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise200.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise234.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise141.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise106.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise305.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise325.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise318.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise43.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise48.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise84.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise287.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise21.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise138.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise187.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise337.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise103.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise355.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise226.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise228.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise87.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise218.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise262.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise197.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise323.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise183.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise249.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise327.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise111.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise254.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise274.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise59.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise4.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise312.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise210.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise306.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise227.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise139.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise211.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise248.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise222.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise50.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise30.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise313.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise321.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise347.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise61.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise223.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise34.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise180.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise3.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise17.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise310.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise70.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise266.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise299.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise148.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise324.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise293.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise104.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise256.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise76.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise332.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise130.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise27.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise82.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise297.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise344.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise259.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise118.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise38.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise154.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise54.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise93.jpg  Predict weather categories: Sunrise_Landscape
+
+CNN Evaluation result:
+Accuracy: 0.8828
+F1 score : 0.5533
+Precision : 0.7760
+Recall : 0.5435
+Confusion matrix:
+ [[  3   1   7   0   0   0   0   0   0   0]
+ [  0  87   8   0   0   0   0   0   0   0]
+ [  0   7  87   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   5   0   0   0   0]
+ [  0   0   0   0   4  26   0   0   0   0]
+ [  0   0   0   0   1  79   0   0   0   0]
+ [  0   0   0   0   0   0   5  17   0   0]
+ [  0   0   0   0   0   0   3 128   0   0]
+ [  0   0   0   0   0   0   0   0   0   9]
+ [  0   0   0   0   0   0   0   0   1 247]]
+AUC-ROC: 0.9018
+
+
+LightGBM:
+C:\ProgramData\miniconda3\python.exe C:\Users\13974\Desktop\Weather\lightgbm_model.py 
+The data loading is complete. The total number of samples: 1125
+The data loading is complete. The total number of samples: 1125
+The sample size of the training set: 400, The number of test set samples: 725
+
+LightGBM Evaluation result:
+Accuracy: 0.6952
+F1 score: 0.6797
+Precision: 0.7100
+Recall: 0.6952
+Confusion matrix:
+[[  0   0   7   0   2   1   0   0   0   2]
+ [  1  37   2   0   2  27   0  21   0   0]
+ [  2   4  56   0   6  11   0   9   0  10]
+ [  1   0   0   0   0   1   0   0   0   2]
+ [  1   0   1   0   7  16   0   1   0   1]
+ [  1   6   2   2   5  62   0   4   0   2]
+ [  0   1   0   0   0   0   4  19   0   0]
+ [  0   2   2   0   2   6   0 114   1   2]
+ [  0   0   0   0   0   0   0   0   3   9]
+ [  0   1  10   1   0   6   0   4   2 221]]
+AUC : 0.8977
+Image predictions:
+Image: Cloudy\cloudy92.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy125.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy250.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy12.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy204.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy244.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy236.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy256.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy42.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy272.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy96.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy156.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy287.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy196.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy246.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy173.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy193.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy237.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy251.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy101.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy190.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy254.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy147.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy143.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy55.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy152.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy292.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy224.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy1.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy138.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy131.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy124.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy210.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy31.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy158.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy52.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy276.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy153.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy47.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy219.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy188.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy206.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy262.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy81.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy65.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy277.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy38.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy33.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy242.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy50.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy174.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy290.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy8.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy35.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy231.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy106.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy270.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy252.jpg  Predict weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy199.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy79.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy255.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy6.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy233.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy159.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy5.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy238.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy298.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy137.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy43.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy201.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy51.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy167.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy56.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy230.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy115.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy264.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy220.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy263.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy281.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy267.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy207.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy98.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy235.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy95.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy203.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy248.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy78.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy200.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy160.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy68.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy39.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy74.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy239.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy135.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy205.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy179.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy183.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy180.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy32.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy130.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy100.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy182.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy154.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy284.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy279.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy93.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy171.jpg  Predict weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy28.jpg  Predict weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy198.jpg  Predict weather categories: Cloudy_Overcast
+Image: Rain\rain50.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain185.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain5.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain42.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain28.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain173.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain89.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain156.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain214.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain24.jpeg  Predict weather categories: Rain_Normal
+Image: Rain\rain209.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain56.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain20.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain164.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain84.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain13.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain145.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain66.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain192.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain102.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain194.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain125.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain111.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain91.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain161.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain36.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain205.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain47.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain138.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain115.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain160.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain147.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain180.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain184.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain136.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain183.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain203.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain63.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain58.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain121.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain80.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain48.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain166.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain151.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain143.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain38.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain182.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain167.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain117.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain127.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain29.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain204.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain109.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain16.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain179.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain120.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain187.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain90.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain177.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain68.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain178.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain135.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain10.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain163.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain40.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain201.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain196.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain88.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain55.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain144.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain44.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain215.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain152.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain149.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain12.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain105.jpg  Predict weather categories: Rain_Heavy
+Image: Rain\rain106.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain197.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain41.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain119.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain30.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain96.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain61.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain122.jpg  Predict weather categories: Rain_Moderate
+Image: Rain\rain75.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain130.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain150.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain155.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain162.jpg  Predict weather categories: Rain_Heavy
+Image: Rain\rain76.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain104.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain124.jpg  Predict weather categories: Rain_Normal
+Image: Rain\rain52.jpg  Predict weather categories: Rain_Normal
+Image: Shine\shine211.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine23.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine209.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine216.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine223.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine65.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine95.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine219.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine28.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine202.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine142.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine35.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine232.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine168.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine91.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine6.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine71.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine29.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine237.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine68.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine199.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine88.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine42.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine220.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine37.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine230.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine198.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine242.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine156.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine131.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine45.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine190.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine213.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine76.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine74.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine148.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine113.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine191.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine171.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine83.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine30.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine111.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine174.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine7.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine227.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine26.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine205.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine25.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine94.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine221.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine138.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine239.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine115.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine160.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine147.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine180.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine184.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine136.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine183.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine245.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine203.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine52.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine121.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine8.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine89.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine166.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine251.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine56.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine114.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine33.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine143.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine231.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine182.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine241.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine243.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine167.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine226.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine117.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine186.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine127.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine222.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine204.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine39.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine109.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine16.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine179.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine181.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine120.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine187.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine81.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine177.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine47.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine80.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine134.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine67.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine178.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine84.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine31.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine135.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine46.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine10.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine58.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine163.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine234.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine201.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine15.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine196.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine87.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine32.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine249.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine36.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine144.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine228.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine97.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine238.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine215.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine152.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine149.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine12.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine105.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine106.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine197.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine235.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine119.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine224.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine77.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine96.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine27.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine122.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine40.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine130.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine155.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine162.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine41.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine104.jpg  Predict weather categories: Shine_Clear
+Image: Shine\shine124.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Shine\shine246.jpg  Predict weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise122.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise183.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise8.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise209.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise336.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise29.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise129.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise347.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise176.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise167.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise314.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise106.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise155.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise287.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise214.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise70.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise275.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise4.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise279.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise17.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise36.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise225.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise247.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise33.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise80.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise21.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise42.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise139.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise132.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise144.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise291.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise40.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise104.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise115.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise62.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise315.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise186.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise118.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise295.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise324.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise309.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise211.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise39.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise191.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise64.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise221.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise306.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise263.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise335.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise90.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise105.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise234.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise207.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise213.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise276.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise250.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise159.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise357.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise237.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise182.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise158.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise172.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise346.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise304.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise96.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise138.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise274.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise337.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise242.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise323.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise99.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise327.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise326.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise117.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise244.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise320.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise41.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise212.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise285.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise311.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise239.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise60.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise124.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise175.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise215.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise235.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise345.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise72.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise203.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise353.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise126.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise200.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise133.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise55.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise202.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise332.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise102.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise162.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise101.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise174.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise188.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise308.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise254.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise201.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise293.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise54.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise204.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise260.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise134.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise163.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise48.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise16.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise228.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise189.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise334.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise152.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise20.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise31.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise205.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise113.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise22.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise251.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise268.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise257.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise230.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise123.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise224.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise278.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise222.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise130.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise343.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise24.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise185.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise305.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise262.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise255.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise218.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise103.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise256.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise37.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise7.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise79.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise283.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise107.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise10.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise301.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise267.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise52.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise198.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise169.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise216.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise226.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise23.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise84.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise338.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise11.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise171.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise131.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise296.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise333.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise136.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise284.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise110.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise25.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise246.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise303.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise232.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise65.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise340.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise109.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise83.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise15.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise157.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise61.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise154.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise196.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise277.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise271.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise354.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise292.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise261.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise12.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise91.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise329.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise75.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise252.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise153.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise240.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise344.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise160.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise43.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise233.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise199.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise328.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise108.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise265.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise145.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise352.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise161.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise294.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise300.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise141.jpg  Predict weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise307.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise143.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise297.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise6.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise310.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise114.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise258.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise193.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise88.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise18.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise3.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise286.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise78.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise32.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise264.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise219.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise94.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise87.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise321.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise322.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise181.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise259.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise348.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise238.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise299.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise355.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise50.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise9.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise1.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise112.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise319.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise38.jpg  Predict weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise281.jpg  Predict weather categories: Sunrise_Landscape
+
+
+XGBoost：
+C:\ProgramData\miniconda3\python.exe C:\Users\13974\Desktop\Weather\xgboost_model.py 
+The data loading is complete. The total number of samples: 1125
+Training set sample: 400，Test set sample: 725
+The data loading is complete. The total number of samples: 1125
+
+XGBoost Evaluation:
+Accuracy: 0.7021
+F1 score: 0.4240
+Precision: 0.5192
+Recall: 0.4249
+Confusion matrix:
+[[  4   0   2   0   2   3   0   0   0   0]
+ [  0  43   2   0   0  27   0  22   0   1]
+ [  4   8  54   0   3  14   0   4   0   7]
+ [  0   0   1   0   0   3   0   0   0   1]
+ [  0   0   1   0   4  23   0   1   0   1]
+ [  0   3   4   0   2  65   0   5   0   1]
+ [  0   0   0   0   0   0   3  18   1   0]
+ [  1   2   3   0   0   6   0 117   0   2]
+ [  0   1   0   0   0   0   0   0   0   8]
+ [  1   1  12   0   1   5   0   6   3 219]]
+AUC-ROC: 0.8638
+Image: Cloudy\cloudy186.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy186.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy293.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy293.jpg saved
+Image: Cloudy\cloudy290.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy290.jpg saved
+Image: Cloudy\cloudy275.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy275.jpg saved
+Image: Cloudy\cloudy169.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy169.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy230.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy230.jpg saved
+Image: Cloudy\cloudy129.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy129.jpg saved
+Image: Cloudy\cloudy118.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy118.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy162.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy162.jpg saved
+Image: Cloudy\cloudy153.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy153.jpg saved
+Image: Cloudy\cloudy175.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy175.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy210.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy210.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy32.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy32.jpg saved
+Image: Cloudy\cloudy271.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy271.jpg saved
+Image: Cloudy\cloudy238.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy238.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy81.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy81.jpg saved
+Image: Cloudy\cloudy283.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy283.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy193.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy193.jpg saved
+Image: Cloudy\cloudy297.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy297.jpg saved
+Image: Cloudy\cloudy63.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy63.jpg saved
+Image: Cloudy\cloudy209.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy209.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy108.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy108.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy208.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy208.jpg saved
+Image: Cloudy\cloudy164.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy164.jpg saved
+Image: Cloudy\cloudy82.jpg Predicted weather categories: Rain_Moderate
+Image: Cloudy\cloudy82.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Cloudy\cloudy126.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy126.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy105.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy105.jpg saved
+Image: Cloudy\cloudy154.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy154.jpg saved
+Image: Cloudy\cloudy17.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy17.jpg saved
+Image: Cloudy\cloudy26.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy26.jpg saved
+Image: Cloudy\cloudy30.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy30.jpg saved
+Image: Cloudy\cloudy102.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy102.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy96.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy96.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy173.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy173.jpg saved
+Image: Cloudy\cloudy58.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy58.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy53.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy53.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy49.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy49.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy185.jpg Predicted weather categories: Rain_Moderate
+Image: Cloudy\cloudy185.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Cloudy\cloudy252.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy252.jpg saved
+Image: Cloudy\cloudy144.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy144.jpg saved
+Image: Cloudy\cloudy59.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy59.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy168.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy168.jpg saved
+Image: Cloudy\cloudy123.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy123.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy215.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy215.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy14.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy14.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy214.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy214.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy51.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy51.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy1.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy1.jpg saved
+Image: Cloudy\cloudy43.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy43.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy250.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy250.jpg saved
+Image: Cloudy\cloudy87.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy87.jpg saved
+Image: Cloudy\cloudy167.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy167.jpg saved
+Image: Cloudy\cloudy36.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy36.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy178.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy178.jpg saved
+Image: Cloudy\cloudy280.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy280.jpg saved
+Image: Cloudy\cloudy265.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy265.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy125.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy125.jpg saved
+Image: Cloudy\cloudy100.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy100.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy226.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy226.jpg saved
+Image: Cloudy\cloudy157.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy157.jpg saved
+Image: Cloudy\cloudy65.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy65.jpg saved
+Image: Cloudy\cloudy86.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy86.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy249.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy249.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy76.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy76.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy188.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy188.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy28.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy28.jpg saved
+Image: Cloudy\cloudy236.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy236.jpg saved
+Image: Cloudy\cloudy197.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy197.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy60.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy60.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy243.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy243.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy134.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy134.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy124.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy124.jpg saved
+Image: Cloudy\cloudy98.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy98.jpg saved
+Image: Cloudy\cloudy12.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy12.jpg saved
+Image: Cloudy\cloudy212.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy212.jpg saved
+Image: Cloudy\cloudy216.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy216.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy268.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy268.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy29.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy29.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy182.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy182.jpg saved
+Image: Cloudy\cloudy281.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy281.jpg saved
+Image: Cloudy\cloudy263.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy263.jpg saved
+Image: Cloudy\cloudy198.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy198.jpg saved
+Image: Cloudy\cloudy233.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy233.jpg saved
+Image: Cloudy\cloudy269.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy269.jpg saved
+Image: Cloudy\cloudy222.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy222.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy228.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy228.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy62.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy62.jpg saved
+Image: Cloudy\cloudy130.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy130.jpg saved
+Image: Cloudy\cloudy16.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy16.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy131.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy131.jpg saved
+Image: Cloudy\cloudy204.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy204.jpg saved
+Image: Cloudy\cloudy247.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy247.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy83.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy83.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy213.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy213.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy25.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy25.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy279.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy279.jpg saved
+Image: Cloudy\cloudy282.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy282.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy67.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy67.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy23.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy23.jpg saved
+Image: Cloudy\cloudy148.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy148.jpg saved
+Image: Cloudy\cloudy9.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy9.jpg saved
+Image: Cloudy\cloudy8.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy8.jpg saved
+Image: Cloudy\cloudy191.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy191.jpg saved
+Image: Cloudy\cloudy171.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy171.jpg saved
+Image: Cloudy\cloudy106.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy106.jpg saved
+Image: Cloudy\cloudy52.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy52.jpg saved
+Image: Cloudy\cloudy111.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy111.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy278.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy278.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy276.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy276.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy174.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy174.jpg saved
+Image: Cloudy\cloudy257.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy257.jpg saved
+Image: Cloudy\cloudy15.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy15.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy74.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy74.jpg saved
+Image: Cloudy\cloudy66.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy66.jpg saved
+Image: Cloudy\cloudy246.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy246.jpg saved
+Image: Cloudy\cloudy161.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy161.jpg saved
+Image: Cloudy\cloudy45.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy45.jpg saved
+Image: Cloudy\cloudy205.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy205.jpg saved
+Image: Cloudy\cloudy4.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy4.jpg saved
+Image: Cloudy\cloudy155.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy155.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy267.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy267.jpg saved
+Image: Cloudy\cloudy221.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy221.jpg saved
+Image: Cloudy\cloudy138.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy138.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy42.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy42.jpg saved
+Image: Cloudy\cloudy239.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy239.jpg saved
+Image: Cloudy\cloudy115.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy115.jpg saved
+Image: Cloudy\cloudy248.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy248.jpg saved
+Image: Cloudy\cloudy75.jpg Predicted weather categories: Rain_Moderate
+Image: Cloudy\cloudy75.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Cloudy\cloudy260.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy260.jpg saved
+Image: Cloudy\cloudy160.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy160.jpg saved
+Image: Cloudy\cloudy253.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy253.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy147.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy147.jpg saved
+Image: Cloudy\cloudy180.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy180.jpg saved
+Image: Cloudy\cloudy184.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy184.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy136.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy136.jpg saved
+Image: Cloudy\cloudy183.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy183.jpg saved
+Image: Cloudy\cloudy291.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy291.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy245.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy245.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy203.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy203.jpg saved
+Image: Cloudy\cloudy94.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy94.jpg saved
+Image: Cloudy\cloudy187.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy187.jpg saved
+Image: Cloudy\cloudy121.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy121.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy299.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy299.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy152.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy152.jpg saved
+Image: Cloudy\cloudy296.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy296.jpg saved
+Image: Cloudy\cloudy117.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy117.jpg saved
+Image: Cloudy\cloudy166.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy166.jpg saved
+Image: Cloudy\cloudy277.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy277.jpg saved
+Image: Cloudy\cloudy151.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy151.jpg saved
+Image: Cloudy\cloudy251.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy251.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy109.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy109.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy114.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy114.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy261.jpg Predicted weather categories: Sunrise_Landscape
+Image: Cloudy\cloudy261.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Cloudy\cloudy68.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy68.jpg saved
+Image: Cloudy\cloudy231.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy231.jpg saved
+Image: Cloudy\cloudy266.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy266.jpg saved
+Image: Cloudy\cloudy234.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy234.jpg saved
+Image: Cloudy\cloudy135.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy135.jpg saved
+Image: Cloudy\cloudy273.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy273.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy156.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy156.jpg saved
+Image: Cloudy\cloudy40.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy40.jpg saved
+Image: Cloudy\cloudy119.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Cloudy\cloudy119.jpg saved
+Image: Cloudy\cloudy220.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy220.jpg saved
+Image: Cloudy\cloudy258.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy258.jpg saved
+Image: Cloudy\cloudy264.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy264.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy143.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy143.jpg saved
+Image: Cloudy\cloudy274.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy274.jpg saved
+Image: Cloudy\cloudy88.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy88.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy93.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy93.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy254.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy254.jpg saved
+Image: Cloudy\cloudy199.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy199.jpg saved
+Image: Cloudy\cloudy170.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy170.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy79.jpg Predicted weather categories: Rain_Moderate
+Image: Cloudy\cloudy79.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Cloudy\cloudy256.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy256.jpg saved
+Image: Cloudy\cloudy90.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy90.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy172.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy172.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy101.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy101.jpg saved
+Image: Cloudy\cloudy227.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy227.jpg saved
+Image: Cloudy\cloudy35.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy35.jpg saved
+Image: Cloudy\cloudy20.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy20.jpg saved
+Image: Cloudy\cloudy292.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy292.jpg saved
+Image: Cloudy\cloudy92.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy92.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy190.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy190.jpg saved
+Image: Cloudy\cloudy110.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy110.jpg saved
+Image: Cloudy\cloudy61.jpg Predicted weather categories: Rain_Moderate
+Image: Cloudy\cloudy61.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Cloudy\cloudy206.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy206.jpg saved
+Image: Cloudy\cloudy2.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy2.jpg saved
+Image: Cloudy\cloudy141.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy141.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy112.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy112.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy113.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy113.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy294.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy294.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy139.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy139.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy80.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy80.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy146.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy146.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy163.jpg Predicted weather categories: Rain_Normal
+Image: Cloudy\cloudy163.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Cloudy\cloudy201.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy201.jpg saved
+Image: Cloudy\cloudy211.jpg Predicted weather categories: Cloudy_Overcast
+Image: Cloudy\cloudy211.jpg saved
+Image: Cloudy\cloudy225.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Cloudy\cloudy225.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Cloudy\cloudy11.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy11.jpg saved
+Image: Cloudy\cloudy150.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Cloudy\cloudy150.jpg saved
+Image: Rain\rain43.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain43.jpg saved
+Image: Rain\rain199.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain199.jpg saved
+Image: Rain\rain113.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain113.jpg saved
+Image: Rain\rain188.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain188.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain137.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain137.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain1.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain1.jpg saved
+Image: Rain\rain103.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain103.jpg saved
+Image: Rain\rain130.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain130.jpg saved
+Image: Rain\rain195.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain195.jpg saved
+Image: Rain\rain64.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain64.jpg saved
+Image: Rain\rain206.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain206.jpg saved
+Image: Rain\rain109.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain109.jpg saved
+Image: Rain\rain104.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain104.jpg saved
+Image: Rain\rain197.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain197.jpg saved
+Image: Rain\rain128.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain128.jpg saved
+Image: Rain\rain96.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain96.jpg saved
+Image: Rain\rain157.jpg Predicted weather categories: Sunrise_Landscape
+Image: Rain\rain157.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Rain\rain99.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain99.jpg saved
+Image: Rain\rain198.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain198.jpg saved
+Image: Rain\rain172.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain172.jpg saved
+Image: Rain\rain178.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain178.jpg saved
+Image: Rain\rain93.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain93.jpg saved
+Image: Rain\rain138.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain138.jpg saved
+Image: Rain\rain181.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain181.jpg saved
+Image: Rain\rain56.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain56.jpg saved
+Image: Rain\rain95.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain95.jpg saved
+Image: Rain\rain131.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain131.jpg saved
+Image: Rain\rain161.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain161.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain92.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain92.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain123.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain123.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain125.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain125.jpg saved
+Image: Rain\rain37.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Rain\rain37.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Rain\rain13.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain13.jpg saved
+Image: Rain\rain122.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain122.jpg saved
+Image: Rain\rain61.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain61.jpg saved
+Image: Rain\rain44.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain44.jpg saved
+Image: Rain\rain84.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain84.jpg saved
+Image: Rain\rain169.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain169.jpg saved
+Image: Rain\rain20.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain20.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain77.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain77.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain164.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain164.jpg saved
+Image: Rain\rain184.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain184.jpg saved
+Image: Rain\rain155.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain155.jpg saved
+Image: Rain\rain94.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain94.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain18.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain18.jpg saved
+Image: Rain\rain49.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain49.jpg saved
+Image: Rain\rain50.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain50.jpg saved
+Image: Rain\rain215.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain215.jpg saved
+Image: Rain\rain148.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain148.jpg saved
+Image: Rain\rain29.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain29.jpg saved
+Image: Rain\rain45.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain45.jpg saved
+Image: Rain\rain121.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain121.jpg saved
+Image: Rain\rain59.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain59.jpg saved
+Image: Rain\rain47.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain47.jpg saved
+Image: Rain\rain100.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain100.jpg saved
+Image: Rain\rain115.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain115.jpg saved
+Image: Rain\rain52.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain52.jpg saved
+Image: Rain\rain204.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain204.jpg saved
+Image: Rain\rain168.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain168.jpg saved
+Image: Rain\rain129.jpg Predicted weather categories: Sunrise_Landscape
+Image: Rain\rain129.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Rain\rain190.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain190.jpg saved
+Image: Rain\rain16.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain16.jpg saved
+Image: Rain\rain154.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain154.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain55.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain55.jpg saved
+Image: Rain\rain146.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain146.jpg saved
+Image: Rain\rain159.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain159.jpg saved
+Image: Rain\rain83.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain83.jpg saved
+Image: Rain\rain25.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain25.jpg saved
+Image: Rain\rain35.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Rain\rain35.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Rain\rain80.jpg Predicted weather categories: Sunrise_Landscape
+Image: Rain\rain80.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Rain\rain57.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain57.jpg saved
+Image: Rain\rain196.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain196.jpg saved
+Image: Rain\rain98.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain98.jpg saved
+Image: Rain\rain48.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain48.jpg saved
+Image: Rain\rain108.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain108.jpg saved
+Image: Rain\rain71.jpg Predicted weather categories: Rain_Moderate
+Image: Rain\rain71.jpg saved
+Image: Rain\rain88.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain88.jpg saved
+Image: Rain\rain156.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain156.jpg saved
+Image: Rain\rain36.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain36.jpg saved
+Image: Rain\rain126.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain126.jpg saved
+Image: Rain\rain192.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain192.jpg saved
+Image: Rain\rain153.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain153.jpg saved
+Image: Rain\rain60.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain60.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain72.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Rain\rain72.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Rain\rain42.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain42.jpg saved
+Image: Rain\rain114.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain114.jpg saved
+Image: Rain\rain141.jpg Predicted weather categories: Cloudy_Overcast
+Image: Rain\rain141.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Rain\rain117.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain117.jpg saved
+Image: Rain\rain22.jpeg Predicted weather categories: Rain_Normal
+Image: Rain\rain22.jpeg saved
+Image: Rain\rain82.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Rain\rain82.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Rain\rain135.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain135.jpg saved
+Image: Rain\rain27.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain27.jpg saved
+Image: Rain\rain214.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain214.jpg saved
+Image: Rain\rain209.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain209.jpg saved
+Image: Rain\rain4.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain4.jpg saved
+Image: Rain\rain11.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain11.jpg saved
+Image: Rain\rain89.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain89.jpg saved
+Image: Rain\rain171.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain171.jpg saved
+Image: Rain\rain78.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain78.jpg saved
+Image: Rain\rain112.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain112.jpg saved
+Image: Rain\rain3.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain3.jpg saved
+Image: Rain\rain75.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain75.jpg saved
+Image: Rain\rain39.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain39.jpg saved
+Image: Rain\rain111.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain111.jpg saved
+Image: Rain\rain149.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain149.jpg saved
+Image: Rain\rain167.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain167.jpg saved
+Image: Rain\rain142.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain142.jpg saved
+Image: Rain\rain134.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain134.jpg saved
+Image: Rain\rain210.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain210.jpg saved
+Image: Rain\rain70.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain70.jpg saved
+Image: Rain\rain58.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain58.jpg saved
+Image: Rain\rain33.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain33.jpg saved
+Image: Rain\rain86.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain86.jpg saved
+Image: Rain\rain74.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain74.jpg saved
+Image: Rain\rain66.jpg Predicted weather categories: Rain_Normal
+Image: Rain\rain66.jpg saved
+Image: Shine\shine122.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine122.jpg saved
+Image: Shine\shine105.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine105.jpg saved
+Image: Shine\shine66.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine66.jpg saved
+Image: Shine\shine152.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine152.jpg saved
+Image: Shine\shine228.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine228.jpg saved
+Image: Shine\shine51.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine51.jpg saved
+Image: Shine\shine146.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine146.jpg saved
+Image: Shine\shine53.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine53.jpg saved
+Image: Shine\shine106.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine106.jpg saved
+Image: Shine\shine50.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine50.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine180.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine180.jpg saved
+Image: Shine\shine22.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine22.jpg saved
+Image: Shine\shine179.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine179.jpg saved
+Image: Shine\shine35.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine35.jpg saved
+Image: Shine\shine125.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine125.jpg saved
+Image: Shine\shine116.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine116.jpg saved
+Image: Shine\shine86.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine86.jpg saved
+Image: Shine\shine108.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine108.jpg saved
+Image: Shine\shine161.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine161.jpg saved
+Image: Shine\shine95.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine95.jpg saved
+Image: Shine\shine221.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine221.jpg saved
+Image: Shine\shine137.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine137.jpg saved
+Image: Shine\shine229.jpg Predicted weather categories: Cloudy_Overcast
+Image: Shine\shine229.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Shine\shine126.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine126.jpg saved
+Image: Shine\shine131.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine131.jpg saved
+Image: Shine\shine181.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine181.jpg saved
+Image: Shine\shine107.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine107.jpg saved
+Image: Shine\shine20.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine20.jpg saved
+Image: Shine\shine78.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine78.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine154.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine154.jpg saved
+Image: Shine\shine210.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine210.jpg saved
+Image: Shine\shine162.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine162.jpg saved
+Image: Shine\shine246.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine246.jpg saved
+Image: Shine\shine159.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine159.jpg saved
+Image: Shine\shine202.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine202.jpg saved
+Image: Shine\shine36.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine36.jpg saved
+Image: Shine\shine135.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine135.jpg saved
+Image: Shine\shine201.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine201.jpg saved
+Image: Shine\shine198.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine198.jpg saved
+Image: Shine\shine76.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine76.jpg saved
+Image: Shine\shine46.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine46.jpg saved
+Image: Shine\shine172.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine172.jpg saved
+Image: Shine\shine220.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine220.jpg saved
+Image: Shine\shine234.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine234.jpg saved
+Image: Shine\shine13.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine13.jpg saved
+Image: Shine\shine249.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine249.jpg saved
+Image: Shine\shine79.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine79.jpg saved
+Image: Shine\shine156.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine156.jpg saved
+Image: Shine\shine227.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine227.jpg saved
+Image: Shine\shine11.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine11.jpg saved
+Image: Shine\shine205.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine205.jpg saved
+Image: Shine\shine218.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine218.jpg saved
+Image: Shine\shine14.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine14.jpg saved
+Image: Shine\shine15.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine15.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine197.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine197.jpg saved
+Image: Shine\shine123.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Shine\shine123.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Shine\shine10.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine10.jpg saved
+Image: Shine\shine63.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine63.jpg saved
+Image: Shine\shine65.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine65.jpg saved
+Image: Shine\shine191.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine191.jpg saved
+Image: Shine\shine212.jpg Predicted weather categories: Sunrise_Landscape
+Image: Shine\shine212.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Shine\shine188.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine188.jpg saved
+Image: Shine\shine8.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine8.jpg saved
+Image: Shine\shine231.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine231.jpg saved
+Image: Shine\shine244.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine244.jpg saved
+Image: Shine\shine195.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine195.jpg saved
+Image: Shine\shine203.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine203.jpg saved
+Image: Shine\shine115.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine115.jpg saved
+Image: Shine\shine24.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine24.jpg saved
+Image: Shine\shine42.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine42.jpg saved
+Image: Shine\shine155.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine155.jpg saved
+Image: Shine\shine109.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine109.jpg saved
+Image: Shine\shine104.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine104.jpg saved
+Image: Shine\shine132.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine132.jpg saved
+Image: Shine\shine89.jpg Predicted weather categories: Sunrise_Aerial
+Image: Shine\shine89.jpg predicted as Sunrise_Aerial, but not saved due to class mismatch.
+Image: Shine\shine150.jpg Predicted weather categories: Cloudy_Overcast
+Image: Shine\shine150.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Shine\shine75.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine75.jpg saved
+Image: Shine\shine45.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine45.jpg saved
+Image: Shine\shine153.jpg Predicted weather categories: Shine_Clear
+Image: Shine\shine153.jpg saved
+Image: Shine\shine12.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine12.jpg saved
+Image: Shine\shine176.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine176.jpg saved
+Image: Shine\shine241.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine241.jpg saved
+Image: Shine\shine245.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine245.jpg saved
+Image: Shine\shine80.jpg Predicted weather categories: Shine_Clear
+Image: Shine\shine80.jpg saved
+Image: Shine\shine217.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine217.jpg saved
+Image: Shine\shine164.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine164.jpg saved
+Image: Shine\shine118.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine118.jpg saved
+Image: Shine\shine250.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine250.jpg saved
+Image: Shine\shine138.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine138.jpg saved
+Image: Shine\shine90.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine90.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine208.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine208.jpg saved
+Image: Shine\shine216.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine216.jpg saved
+Image: Shine\shine148.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine148.jpg saved
+Image: Shine\shine26.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine26.jpg saved
+Image: Shine\shine47.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine47.jpg saved
+Image: Shine\shine200.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine200.jpg saved
+Image: Shine\shine206.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine206.jpg saved
+Image: Shine\shine173.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine173.jpg saved
+Image: Shine\shine25.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine25.jpg saved
+Image: Shine\shine239.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine239.jpg saved
+Image: Shine\shine232.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine232.jpg saved
+Image: Shine\shine87.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine87.jpg saved
+Image: Shine\shine147.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine147.jpg saved
+Image: Shine\shine165.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine165.jpg saved
+Image: Shine\shine59.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine59.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine99.jpg Predicted weather categories: Cloudy_Overcast
+Image: Shine\shine99.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Shine\shine225.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine225.jpg saved
+Image: Shine\shine71.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine71.jpg saved
+Image: Shine\shine169.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine169.jpg saved
+Image: Shine\shine23.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Shine\shine23.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Shine\shine240.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine240.jpg saved
+Image: Shine\shine139.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine139.jpg saved
+Image: Shine\shine43.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine43.jpg saved
+Image: Shine\shine27.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine27.jpg saved
+Image: Shine\shine187.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine187.jpg saved
+Image: Shine\shine74.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine74.jpg saved
+Image: Shine\shine196.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine196.jpg saved
+Image: Shine\shine143.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine143.jpg saved
+Image: Shine\shine128.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Shine\shine128.jpg predicted as Cloudy_AboutToRain, but not saved due to class mismatch.
+Image: Shine\shine226.jpg Predicted weather categories: Shine_Clear
+Image: Shine\shine226.jpg saved
+Image: Shine\shine167.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine167.jpg saved
+Image: Shine\shine31.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine31.jpg saved
+Image: Shine\shine192.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine192.jpg saved
+Image: Shine\shine174.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine174.jpg saved
+Image: Shine\shine193.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine193.jpg saved
+Image: Shine\shine85.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine85.jpg saved
+Image: Shine\shine170.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine170.jpg saved
+Image: Shine\shine215.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine215.jpg saved
+Image: Shine\shine168.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine168.jpg saved
+Image: Shine\shine93.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine93.jpg saved
+Image: Shine\shine127.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine127.jpg saved
+Image: Shine\shine67.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine67.jpg saved
+Image: Shine\shine251.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine251.jpg saved
+Image: Shine\shine171.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine171.jpg saved
+Image: Shine\shine242.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine242.jpg saved
+Image: Shine\shine175.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine175.jpg saved
+Image: Shine\shine83.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine83.jpg saved
+Image: Shine\shine252.jpg Predicted weather categories: Sunrise_Landscape
+Image: Shine\shine252.jpg predicted as Sunrise_Landscape, but not saved due to class mismatch.
+Image: Shine\shine114.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine114.jpg saved
+Image: Shine\shine199.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine199.jpg saved
+Image: Shine\shine183.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine183.jpg saved
+Image: Shine\shine144.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine144.jpg saved
+Image: Shine\shine253.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine253.jpg saved
+Image: Shine\shine40.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine40.jpg saved
+Image: Shine\shine41.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine41.jpg saved
+Image: Shine\shine88.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine88.jpg saved
+Image: Shine\shine37.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine37.jpg saved
+Image: Shine\shine29.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine29.jpg saved
+Image: Shine\shine222.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine222.jpg saved
+Image: Shine\shine57.jpg Predicted weather categories: Rain_Normal
+Image: Shine\shine57.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Shine\shine84.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine84.jpg saved
+Image: Shine\shine219.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine219.jpg saved
+Image: Shine\shine1.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Shine\shine1.jpg saved
+Image: Sunrise\sunrise320.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise320.jpg saved
+Image: Sunrise\sunrise155.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise155.jpg saved
+Image: Sunrise\sunrise172.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise172.jpg saved
+Image: Sunrise\sunrise149.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise149.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise56.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise56.jpg saved
+Image: Sunrise\sunrise69.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise69.jpg saved
+Image: Sunrise\sunrise9.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise9.jpg saved
+Image: Sunrise\sunrise15.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise15.jpg saved
+Image: Sunrise\sunrise174.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise174.jpg saved
+Image: Sunrise\sunrise159.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise159.jpg saved
+Image: Sunrise\sunrise153.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise153.jpg saved
+Image: Sunrise\sunrise119.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise119.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise186.jpg Predicted weather categories: Rain_Normal
+Image: Sunrise\sunrise186.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Sunrise\sunrise7.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise7.jpg saved
+Image: Sunrise\sunrise47.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise47.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise71.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise71.jpg saved
+Image: Sunrise\sunrise13.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise13.jpg saved
+Image: Sunrise\sunrise194.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise194.jpg saved
+Image: Sunrise\sunrise348.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise348.jpg saved
+Image: Sunrise\sunrise281.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise281.jpg saved
+Image: Sunrise\sunrise100.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise100.jpg saved
+Image: Sunrise\sunrise167.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise167.jpg saved
+Image: Sunrise\sunrise42.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise42.jpg saved
+Image: Sunrise\sunrise51.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise51.jpg saved
+Image: Sunrise\sunrise196.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise196.jpg saved
+Image: Sunrise\sunrise177.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise177.jpg saved
+Image: Sunrise\sunrise74.jpg Predicted weather categories: Rain_Normal
+Image: Sunrise\sunrise74.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Sunrise\sunrise151.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise151.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise12.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise12.jpg saved
+Image: Sunrise\sunrise86.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Sunrise\sunrise86.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Sunrise\sunrise300.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise300.jpg saved
+Image: Sunrise\sunrise173.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise173.jpg saved
+Image: Sunrise\sunrise335.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise335.jpg saved
+Image: Sunrise\sunrise108.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise108.jpg saved
+Image: Sunrise\sunrise350.jpg Predicted weather categories: Rain_Moderate
+Image: Sunrise\sunrise350.jpg predicted as Rain_Moderate, but not saved due to class mismatch.
+Image: Sunrise\sunrise5.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise5.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise212.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise212.jpg saved
+Image: Sunrise\sunrise342.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise342.jpg saved
+Image: Sunrise\sunrise161.jpg Predicted weather categories: Cloudy_Multicloud
+Image: Sunrise\sunrise161.jpg predicted as Cloudy_Multicloud, but not saved due to class mismatch.
+Image: Sunrise\sunrise192.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise192.jpg saved
+Image: Sunrise\sunrise288.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise288.jpg saved
+Image: Sunrise\sunrise206.jpg Predicted weather categories: Cloudy_AboutToRain
+Image: Sunrise\sunrise206.jpg predicted as Cloudy_AboutToRain, but not saved due to class mismatch.
+Image: Sunrise\sunrise127.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise127.jpg saved
+Image: Sunrise\sunrise304.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise304.jpg saved
+Image: Sunrise\sunrise314.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise314.jpg saved
+Image: Sunrise\sunrise90.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise90.jpg saved
+Image: Sunrise\sunrise137.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise137.jpg saved
+Image: Sunrise\sunrise267.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise267.jpg saved
+Image: Sunrise\sunrise263.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise263.jpg saved
+Image: Sunrise\sunrise131.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise131.jpg saved
+Image: Sunrise\sunrise160.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise160.jpg saved
+Image: Sunrise\sunrise31.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise31.jpg saved
+Image: Sunrise\sunrise277.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise277.jpg saved
+Image: Sunrise\sunrise224.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise224.jpg saved
+Image: Sunrise\sunrise91.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise91.jpg saved
+Image: Sunrise\sunrise53.jpg Predicted weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise53.jpg saved
+Image: Sunrise\sunrise144.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise144.jpg saved
+Image: Sunrise\sunrise271.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise271.jpg saved
+Image: Sunrise\sunrise346.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise346.jpg saved
+Image: Sunrise\sunrise247.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise247.jpg saved
+Image: Sunrise\sunrise294.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise294.jpg saved
+Image: Sunrise\sunrise329.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise329.jpg saved
+Image: Sunrise\sunrise307.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise307.jpg saved
+Image: Sunrise\sunrise165.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise165.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise152.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise152.jpg saved
+Image: Sunrise\sunrise36.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise36.jpg saved
+Image: Sunrise\sunrise39.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise39.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise64.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise64.jpg saved
+Image: Sunrise\sunrise279.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise279.jpg saved
+Image: Sunrise\sunrise6.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise6.jpg saved
+Image: Sunrise\sunrise193.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise193.jpg saved
+Image: Sunrise\sunrise1.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise1.jpg saved
+Image: Sunrise\sunrise94.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise94.jpg saved
+Image: Sunrise\sunrise116.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise116.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise319.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise319.jpg saved
+Image: Sunrise\sunrise66.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise66.jpg saved
+Image: Sunrise\sunrise338.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise338.jpg saved
+Image: Sunrise\sunrise135.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise135.jpg saved
+Image: Sunrise\sunrise117.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise117.jpg saved
+Image: Sunrise\sunrise73.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise73.jpg saved
+Image: Sunrise\sunrise16.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise16.jpg saved
+Image: Sunrise\sunrise83.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise83.jpg saved
+Image: Sunrise\sunrise243.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise243.jpg saved
+Image: Sunrise\sunrise147.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise147.jpg saved
+Image: Sunrise\sunrise121.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise121.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise35.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise35.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise112.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise112.jpg saved
+Image: Sunrise\sunrise278.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise278.jpg saved
+Image: Sunrise\sunrise23.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise23.jpg saved
+Image: Sunrise\sunrise79.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise79.jpg saved
+Image: Sunrise\sunrise198.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise198.jpg saved
+Image: Sunrise\sunrise356.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise356.jpg saved
+Image: Sunrise\sunrise168.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise168.jpg saved
+Image: Sunrise\sunrise40.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise40.jpg saved
+Image: Sunrise\sunrise202.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise202.jpg saved
+Image: Sunrise\sunrise45.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise45.jpg saved
+Image: Sunrise\sunrise219.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise219.jpg saved
+Image: Sunrise\sunrise150.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise150.jpg saved
+Image: Sunrise\sunrise241.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise241.jpg saved
+Image: Sunrise\sunrise236.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise236.jpg saved
+Image: Sunrise\sunrise239.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise239.jpg saved
+Image: Sunrise\sunrise195.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise195.jpg saved
+Image: Sunrise\sunrise275.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise275.jpg saved
+Image: Sunrise\sunrise65.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise65.jpg saved
+Image: Sunrise\sunrise126.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise126.jpg saved
+Image: Sunrise\sunrise156.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise156.jpg saved
+Image: Sunrise\sunrise95.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise95.jpg saved
+Image: Sunrise\sunrise326.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise326.jpg saved
+Image: Sunrise\sunrise89.jpeg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise89.jpeg saved
+Image: Sunrise\sunrise354.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise354.jpg saved
+Image: Sunrise\sunrise29.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise29.jpg saved
+Image: Sunrise\sunrise133.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise133.jpg saved
+Image: Sunrise\sunrise301.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise301.jpg saved
+Image: Sunrise\sunrise257.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise257.jpg saved
+Image: Sunrise\sunrise339.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise339.jpg saved
+Image: Sunrise\sunrise231.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise231.jpg saved
+Image: Sunrise\sunrise115.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise115.jpg saved
+Image: Sunrise\sunrise311.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise311.jpg saved
+Image: Sunrise\sunrise191.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise191.jpg saved
+Image: Sunrise\sunrise113.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise113.jpg saved
+Image: Sunrise\sunrise289.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise289.jpg saved
+Image: Sunrise\sunrise125.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise125.jpg saved
+Image: Sunrise\sunrise37.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise37.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise298.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise298.jpg saved
+Image: Sunrise\sunrise157.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise157.jpg saved
+Image: Sunrise\sunrise32.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise32.jpg saved
+Image: Sunrise\sunrise357.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise357.jpg saved
+Image: Sunrise\sunrise178.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise178.jpg saved
+Image: Sunrise\sunrise20.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise20.jpg saved
+Image: Sunrise\sunrise209.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise209.jpg saved
+Image: Sunrise\sunrise207.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise207.jpg saved
+Image: Sunrise\sunrise164.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise164.jpg saved
+Image: Sunrise\sunrise230.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise230.jpg saved
+Image: Sunrise\sunrise96.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise96.jpg saved
+Image: Sunrise\sunrise80.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise80.jpg saved
+Image: Sunrise\sunrise122.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise122.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise67.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise67.jpg saved
+Image: Sunrise\sunrise272.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise272.jpg saved
+Image: Sunrise\sunrise78.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise78.jpg saved
+Image: Sunrise\sunrise246.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise246.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise322.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise322.jpg saved
+Image: Sunrise\sunrise316.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise316.jpg saved
+Image: Sunrise\sunrise26.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise26.jpg saved
+Image: Sunrise\sunrise166.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise166.jpg saved
+Image: Sunrise\sunrise333.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise333.jpg saved
+Image: Sunrise\sunrise110.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise110.jpg saved
+Image: Sunrise\sunrise109.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise109.jpg saved
+Image: Sunrise\sunrise162.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise162.jpg saved
+Image: Sunrise\sunrise128.jpg Predicted weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise128.jpg saved
+Image: Sunrise\sunrise221.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise221.jpg saved
+Image: Sunrise\sunrise52.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise52.jpg saved
+Image: Sunrise\sunrise101.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise101.jpg saved
+Image: Sunrise\sunrise169.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise169.jpg saved
+Image: Sunrise\sunrise14.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise14.jpg saved
+Image: Sunrise\sunrise182.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise182.jpg saved
+Image: Sunrise\sunrise203.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise203.jpg saved
+Image: Sunrise\sunrise235.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise235.jpg saved
+Image: Sunrise\sunrise189.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise189.jpg saved
+Image: Sunrise\sunrise145.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise145.jpg saved
+Image: Sunrise\sunrise229.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise229.jpg saved
+Image: Sunrise\sunrise49.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise49.jpg saved
+Image: Sunrise\sunrise72.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise72.jpg saved
+Image: Sunrise\sunrise199.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise199.jpg saved
+Image: Sunrise\sunrise88.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise88.jpg saved
+Image: Sunrise\sunrise184.jpg Predicted weather categories: Rain_Normal
+Image: Sunrise\sunrise184.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Sunrise\sunrise340.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise340.jpg saved
+Image: Sunrise\sunrise244.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise244.jpg saved
+Image: Sunrise\sunrise188.jpg Predicted weather categories: Sunrise_Aerial
+Image: Sunrise\sunrise188.jpg saved
+Image: Sunrise\sunrise97.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise97.jpg saved
+Image: Sunrise\sunrise205.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise205.jpg saved
+Image: Sunrise\sunrise214.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise214.jpg saved
+Image: Sunrise\sunrise352.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise352.jpg saved
+Image: Sunrise\sunrise75.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise75.jpg saved
+Image: Sunrise\sunrise308.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise308.jpg saved
+Image: Sunrise\sunrise261.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise261.jpg saved
+Image: Sunrise\sunrise251.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise251.jpg saved
+Image: Sunrise\sunrise295.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise295.jpg saved
+Image: Sunrise\sunrise258.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise258.jpg saved
+Image: Sunrise\sunrise343.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise343.jpg saved
+Image: Sunrise\sunrise317.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise317.jpg saved
+Image: Sunrise\sunrise269.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise269.jpg saved
+Image: Sunrise\sunrise24.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise24.jpg saved
+Image: Sunrise\sunrise63.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise63.jpg saved
+Image: Sunrise\sunrise286.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise286.jpg saved
+Image: Sunrise\sunrise200.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise200.jpg saved
+Image: Sunrise\sunrise234.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise234.jpg saved
+Image: Sunrise\sunrise141.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise141.jpg saved
+Image: Sunrise\sunrise106.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise106.jpg saved
+Image: Sunrise\sunrise305.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise305.jpg saved
+Image: Sunrise\sunrise325.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise325.jpg saved
+Image: Sunrise\sunrise318.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise318.jpg saved
+Image: Sunrise\sunrise43.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise43.jpg saved
+Image: Sunrise\sunrise48.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise48.jpg saved
+Image: Sunrise\sunrise84.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise84.jpg saved
+Image: Sunrise\sunrise287.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise287.jpg saved
+Image: Sunrise\sunrise21.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise21.jpg saved
+Image: Sunrise\sunrise138.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise138.jpg saved
+Image: Sunrise\sunrise187.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise187.jpg saved
+Image: Sunrise\sunrise337.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise337.jpg saved
+Image: Sunrise\sunrise103.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise103.jpg saved
+Image: Sunrise\sunrise355.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise355.jpg saved
+Image: Sunrise\sunrise226.jpg Predicted weather categories: Rain_Normal
+Image: Sunrise\sunrise226.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Sunrise\sunrise228.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise228.jpg saved
+Image: Sunrise\sunrise87.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise87.jpg saved
+Image: Sunrise\sunrise218.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise218.jpg saved
+Image: Sunrise\sunrise262.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise262.jpg saved
+Image: Sunrise\sunrise197.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise197.jpg saved
+Image: Sunrise\sunrise323.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise323.jpg saved
+Image: Sunrise\sunrise183.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise183.jpg saved
+Image: Sunrise\sunrise249.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise249.jpg saved
+Image: Sunrise\sunrise327.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise327.jpg saved
+Image: Sunrise\sunrise111.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise111.jpg saved
+Image: Sunrise\sunrise254.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise254.jpg saved
+Image: Sunrise\sunrise274.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise274.jpg saved
+Image: Sunrise\sunrise59.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise59.jpg saved
+Image: Sunrise\sunrise4.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise4.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise312.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise312.jpg saved
+Image: Sunrise\sunrise210.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise210.jpg saved
+Image: Sunrise\sunrise306.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise306.jpg saved
+Image: Sunrise\sunrise227.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise227.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise139.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise139.jpg saved
+Image: Sunrise\sunrise211.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise211.jpg saved
+Image: Sunrise\sunrise248.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise248.jpg saved
+Image: Sunrise\sunrise222.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise222.jpg saved
+Image: Sunrise\sunrise50.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise50.jpg saved
+Image: Sunrise\sunrise30.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise30.jpg saved
+Image: Sunrise\sunrise313.jpg Predicted weather categories: Rain_Normal
+Image: Sunrise\sunrise313.jpg predicted as Rain_Normal, but not saved due to class mismatch.
+Image: Sunrise\sunrise321.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise321.jpg saved
+Image: Sunrise\sunrise347.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise347.jpg saved
+Image: Sunrise\sunrise61.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise61.jpg saved
+Image: Sunrise\sunrise223.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise223.jpg saved
+Image: Sunrise\sunrise34.jpg Predicted weather categories: Shine_PartlyCloudy
+Image: Sunrise\sunrise34.jpg predicted as Shine_PartlyCloudy, but not saved due to class mismatch.
+Image: Sunrise\sunrise180.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise180.jpg saved
+Image: Sunrise\sunrise3.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise3.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise17.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise17.jpg saved
+Image: Sunrise\sunrise310.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise310.jpg saved
+Image: Sunrise\sunrise70.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise70.jpg saved
+Image: Sunrise\sunrise266.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise266.jpg saved
+Image: Sunrise\sunrise299.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise299.jpg saved
+Image: Sunrise\sunrise148.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise148.jpg saved
+Image: Sunrise\sunrise324.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise324.jpg saved
+Image: Sunrise\sunrise293.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise293.jpg saved
+Image: Sunrise\sunrise104.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise104.jpg saved
+Image: Sunrise\sunrise256.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise256.jpg saved
+Image: Sunrise\sunrise76.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise76.jpg saved
+Image: Sunrise\sunrise332.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise332.jpg saved
+Image: Sunrise\sunrise130.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise130.jpg saved
+Image: Sunrise\sunrise27.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise27.jpg saved
+Image: Sunrise\sunrise82.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise82.jpg saved
+Image: Sunrise\sunrise297.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise297.jpg saved
+Image: Sunrise\sunrise344.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise344.jpg saved
+Image: Sunrise\sunrise259.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise259.jpg saved
+Image: Sunrise\sunrise118.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise118.jpg saved
+Image: Sunrise\sunrise38.jpg Predicted weather categories: Cloudy_Overcast
+Image: Sunrise\sunrise38.jpg predicted as Cloudy_Overcast, but not saved due to class mismatch.
+Image: Sunrise\sunrise154.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise154.jpg saved
+Image: Sunrise\sunrise54.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise54.jpg saved
+Image: Sunrise\sunrise93.jpg Predicted weather categories: Sunrise_Landscape
+Image: Sunrise\sunrise93.jpg saved
+
+
+
+
+
